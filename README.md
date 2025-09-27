@@ -9,7 +9,7 @@ I just like to build stuff time to time.
 ## About Me
 
 - **Education:** B.S. in Computer Science, Georgia Institute of Technology (Expected May 2027)  
-- **Research & Projects:** UCF Photovoltaics Team | GT CATLab | SocWeB Lab
+- **Research & Projects:** UCF Photovoltaics Team | GT CATLab | SocWeB Lab | DS@GT
 - **Interests:** Basketball, reading, exploring new foods, and spending time with cats (thanks to my dog shedding allergy)
 
 ---
@@ -23,7 +23,7 @@ Java, Python, C++, C, Go, JavaScript, TypeScript, HTML/CSS, PowerShell, Bash, SQ
 React, Next.js, Express.js, Node.js, Tailwind.css, Flask, Django, PyTorch, TensorFlow, Keras, Scikit-learn, OpenCV, NumPy, Pandas, Matplotlib  
 
 **Tools & Platforms:**  
-Git, Jira, Slack, Vercel, Jupyter Notebook, Tableau, MongoDB, Firebase, Supabase, Linux, PostgreSQL  
+Git, Jira, Slack, Vercel, Jupyter Notebook, Tableau, MongoDB, Firebase, Supabase, Linux, PostgreSQL, NoSQL
 
 **Concepts:**  
 Machine Learning, Full-Stack Development, Computer Vision, Cloud Computing, DevOps, Agile/Scrum, Software Engineering  
